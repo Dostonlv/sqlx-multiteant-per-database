@@ -1,0 +1,14 @@
+[package]
+name = "rs-sqlx"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full", "fs"] }
+sqlx = { version = "0.9", features = [
+    "runtime-tokio",
+    "tls-native-tls",
+    "postgres",
+    "migrate",
+] }
+dotenvy = "0.15"
